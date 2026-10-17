@@ -10,21 +10,21 @@ class Phui < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/phall1/phui/releases/download/v0.18.3/phui-darwin-arm64.tar.gz"
-      sha256 "5bd3ea621c76cfde28218226c83ed12a9db5ae58826be13cf990ecb622250829"
+      url "https://github.com/phall1/phui/releases/download/v0.19.0/phui-darwin-arm64.tar.gz"
+      sha256 "4cb68d505e98f48aee7cf54f8e49997a0b0043d1665adde8fe2e7d9f6588052c"
     else
-      url "https://github.com/phall1/phui/releases/download/v0.18.3/phui-darwin-x64.tar.gz"
-      sha256 "4f207f2a4f8ca5bb29b3dbe45079bcabc74e4d890cde62f289b965b6f8880f74"
+      url "https://github.com/phall1/phui/releases/download/v0.19.0/phui-darwin-x64.tar.gz"
+      sha256 "41b0be8b152670033dc227b1bf3153fbd8c1cfb5f0718d4d7e3929253ea80e97"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/phall1/phui/releases/download/v0.18.3/phui-linux-arm64.tar.gz"
-      sha256 "a2d175779dee01d2bc70cf3e81b297b9985f75295d6633d497617ab4562031b4"
+      url "https://github.com/phall1/phui/releases/download/v0.19.0/phui-linux-arm64.tar.gz"
+      sha256 "3793c7f83d63b124abbb59bfa67390860c92332392e067c4cf0759d76bcd0ed8"
     else
-      url "https://github.com/phall1/phui/releases/download/v0.18.3/phui-linux-x64.tar.gz"
-      sha256 "7182566d680f91d6cfda668a668eca246ded090430c7aa004b4a6d2894ce7eb3"
+      url "https://github.com/phall1/phui/releases/download/v0.19.0/phui-linux-x64.tar.gz"
+      sha256 "19c1c7bc1cd4351595fede31ada7cd1e27e10ce143181f71fd3a50955e0e8678"
     end
   end
 
