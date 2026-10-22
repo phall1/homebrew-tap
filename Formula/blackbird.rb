@@ -10,8 +10,8 @@ class Blackbird < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/phall1/blackbird/releases/download/v0.9.0/blackbird-v0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "cae08bc079651c832d1a3b43ab2cfaa34b766ee5222386750f754240d5b9e41d"
+      url "https://github.com/phall1/blackbird/releases/download/v0.9.1/blackbird-v0.9.1-aarch64-apple-darwin.tar.gz"
+      sha256 "4c9511322faec1d210e521eea06dd5ddd8e3e2436d7ae68ea437c58fde7b71c8"
     else
       odie "Blackbird currently requires Apple Silicon on macOS"
     end
@@ -19,11 +19,11 @@ class Blackbird < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/phall1/blackbird/releases/download/v0.9.0/blackbird-v0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c41417f7a1a7328493609ad9f867e7f8326dce557a872bed61a3b7521a925418"
+      url "https://github.com/phall1/blackbird/releases/download/v0.9.1/blackbird-v0.9.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0546280d80e55d23064c9ec829d86e7ec2e24059ecda183de4719fdcf04740e6"
     else
-      url "https://github.com/phall1/blackbird/releases/download/v0.9.0/blackbird-v0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "572770f101f4a9fa1549fca15120f1f1c92d3d0707d9ef25f0de18bd71aec6e9"
+      url "https://github.com/phall1/blackbird/releases/download/v0.9.1/blackbird-v0.9.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4cc64ce6f110d7fba82fd62d2457d55793f876cd910b9aac2a02b7ad06dcd4af"
     end
   end
 
