@@ -11,21 +11,21 @@ class Phig < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/phall1/phig/releases/download/v1.8.0/phig-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "3995cb40785fb169ba3b521f9e55801b36f5cb9b17ff49e35064e1f79f4803f8"
+      url "https://github.com/phall1/phig/releases/download/v1.9.0/phig-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "0f3bfe09897159e616622068231369cd0755ea50861c14fbf93dac59ce586a22"
     else
-      url "https://github.com/phall1/phig/releases/download/v1.8.0/phig-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "8890672aa08d3ad90cdb2ea87d2cbd51dba8e417c8bea2d703aa05aabbf01f57"
+      url "https://github.com/phall1/phig/releases/download/v1.9.0/phig-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "203168c7b80cce1241c8f117be9986c492048af8a5273990c7776d7bfd8f8b03"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/phall1/phig/releases/download/v1.8.0/phig-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1e576b61431678da1d32969981c25630757634cb5c2d0b65237c0d7804fa2c7e"
+      url "https://github.com/phall1/phig/releases/download/v1.9.0/phig-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c7fd446dcaec3a42007335db9e52ff566dec2fd7bc25a65cf0f8a5fbce49997f"
     else
-      url "https://github.com/phall1/phig/releases/download/v1.8.0/phig-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f085212d92343640bb7fa672b123ead41d1b259bc30a82d4d3240ce009bb7ae1"
+      url "https://github.com/phall1/phig/releases/download/v1.9.0/phig-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "07540625214c4e361b65dbb429b378ebf741b8f0e74b2bbe4ee25f0e423dd867"
     end
   end
 
